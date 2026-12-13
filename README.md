@@ -4,6 +4,10 @@ Briefing Editions turns scheduled agent output into a single-file HTML page you 
 
 A reading layer, not a dashboard: the agents write, the template makes the page.
 
+## Why this exists
+
+Briefing Editions is a small public artifact, not a product. I built it because most agent tooling is about monitoring runs — a title, a timestamp, a status — while the useful part is the reading. This is the reading layer: one self-contained page, no server, no account, no dashboard. The template is deliberately generic so the content stays yours, and the repo is small enough to read in one sitting. If it earns a few installs and some honest feedback, it has done its job.
+
 ## What it is good for
 
 1. **Morning research digest** — merge several overnight jobs into one edition you read with coffee instead of scrolling three chats.
