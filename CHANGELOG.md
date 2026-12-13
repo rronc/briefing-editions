@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 — 2026-12-13
+
+- Theme switch now uses inline SVG icons (auto / light / dark) with accessible labels; still CSS-only and Quick Look safe.
+- README: clearer introduction, five use cases and a brief feature summary.
+
 ## 1.0.0 — 2026-12-13
 
 - Initial public release.

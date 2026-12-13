@@ -63,9 +63,12 @@
   .masthead{border-bottom:1px solid var(--ink);padding-bottom:16px;margin-bottom:36px}
   .masthead-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
   .masthead-tools{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
-  .theme-switch{display:flex;gap:10px;align-items:baseline}
-  .theme-switch label{font-size:.58rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);cursor:pointer;padding:6px 1px;line-height:1;border-bottom:1px solid transparent}
+  .theme-switch{display:flex;gap:12px;align-items:center}
+  .theme-switch label{display:inline-flex;align-items:center;justify-content:center;color:var(--muted);cursor:pointer;padding:5px 1px;line-height:1;border-bottom:1px solid transparent}
   .theme-switch label:hover{color:var(--accent)}
+  .theme-icon{width:15px;height:15px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .theme-icon .icon-fill{fill:currentColor;stroke:none}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   #theme-auto:checked ~ .theme-root .theme-switch label[for="theme-auto"],
   #theme-light:checked ~ .theme-root .theme-switch label[for="theme-light"],
   #theme-dark:checked ~ .theme-root .theme-switch label[for="theme-dark"]{color:var(--accent);border-bottom-color:var(--accent)}
@@ -258,9 +261,9 @@
       <div class="wordmark">The Daily Page</div>
       <div class="masthead-tools">
         <div class="theme-switch" role="group" aria-label="Theme">
-          <label for="theme-auto">Auto</label>
-          <label for="theme-light">Light</label>
-          <label for="theme-dark">Dark</label>
+          <label for="theme-auto" title="Auto (follow system)"><svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="icon-fill" d="M12 3a9 9 0 0 1 0 18z"/></svg><span class="sr-only">Auto</span></label>
+          <label for="theme-light" title="Light"><svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg><span class="sr-only">Light</span></label>
+          <label for="theme-dark" title="Dark"><svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span class="sr-only">Dark</span></label>
         </div>
         <div class="issue">No. 001 · Sample</div>
       </div>

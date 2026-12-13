@@ -1,8 +1,26 @@
 # Briefing Editions
 
-A single-file HTML "newspaper" for Hermes cron output. The model writes the news as JSON; this folder turns it into a page that opens in any browser.
+Briefing Editions turns scheduled agent output into a single-file HTML page you actually read. Your cron jobs, research runs and reviews already produce good material, but it arrives as chat messages that scroll away. This gives every run a designed reading surface: one page, in the browser, on the laptop or the phone.
 
 A reading layer, not a dashboard: the agents write, the template makes the page.
+
+## What it is good for
+
+1. **Morning research digest** — merge several overnight jobs into one edition you read with coffee instead of scrolling three chats.
+2. **Community listening brief** — a Reddit, X or forum scan that keeps the strongest threads, the watch-only items and the reasons why.
+3. **Weekly review** — commitments, stalled work and next week's plan on one page, with the source links still attached.
+4. **Operations report** — task runs, backups, alerts and failures with status labels and a details drawer, so a degraded run cannot read as a quiet day.
+5. **Code review digest** — pull requests waiting, changes requested and merged, with the review notes in a no-JS drawer.
+
+## Features
+
+- One self-contained HTML file — inline CSS, system fonts, no server, no accounts.
+- The model writes JSON; the template writes the page, so styling costs zero tokens per run and the design never drifts.
+- Six block types: text/thread, video, image, task run, alert and code review.
+- CSS-only tabs (All / Read / Watch / Ran / Code) and an icon-based Auto / Light / Dark switch; both work in Quick Look without JavaScript.
+- Mobile section jump bar, copy/mark-read in a real browser, print styles.
+- Deterministic Python renderer, standard library only; `--out` chooses the file or folder.
+- MIT.
 
 ## Screenshots
 

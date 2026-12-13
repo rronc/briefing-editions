@@ -1,7 +1,7 @@
 ---
 name: briefing-editions
 description: "Render recurring briefings as a single-file HTML newspaper."
-version: 1.0.0
+version: 1.0.1
 author: Rron Cena
 license: MIT
 platforms: [windows, linux, macos]
@@ -69,7 +69,7 @@ Point at `README.md`; do not paste the schema into the prompt unless the user as
 
 - One file: inline CSS, system fonts, no external assets by default. Media blocks use CSS placeholders; an optional `image` URL is the only remote asset. The page renders offline.
 - Links are plain `https://`.
-- Theme: Auto follows the system; Light and Dark force a mode. The switch is CSS-only so it works in Quick Look; browsers persist the choice.
+- Theme: Auto follows the system; Light and Dark force a mode. The switch is CSS-only so it works in Quick Look; browsers persist the choice. The switch uses inline SVG icons for Auto / Light / Dark with hidden text labels.
 - Every item gets Copy (headline + URL) and Mark read; both are hidden unless JavaScript runs, so Quick Look shows no dead buttons.
 - Read state is per-file localStorage; no archive, index or cross-device sync.
 - Include print styles.
