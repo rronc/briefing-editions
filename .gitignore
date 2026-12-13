@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated editions are local artifacts
+editions/
+
+# Content is private by default; only the fictional sample ships
+data/*.json
+!data/sample.json

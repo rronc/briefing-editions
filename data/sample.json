@@ -1,0 +1,175 @@
+{
+  "edition": {
+    "title": "The Daily Page",
+    "subtitle": "A sample edition · single-file HTML",
+    "date": "2026-01-15",
+    "slug": "sample-edition",
+    "date_line": "Thursday, 15 January 2026 · Everywhere",
+    "issue": "No. 001 · Sample",
+    "source_line": "Sample data · not a live run",
+    "tabs": [
+      {"id": "all", "label": "All"},
+      {"id": "read", "label": "Read"},
+      {"id": "watch", "label": "Watch"},
+      {"id": "ran", "label": "Ran"},
+      {"id": "code", "label": "Code"}
+    ]
+  },
+  "lead": {
+    "kicker": "The reading layer · sample",
+    "title": "Your agents write. This is where you read.",
+    "standfirst": "One self-contained HTML page collects everything a scheduled run produced — a thread, a video, a task log, an alert, a code review.",
+    "meta": "Sample edition · no live sources",
+    "chips": ["sample", "single file"],
+    "url": "https://example.com/lead"
+  },
+  "sections": [
+    {
+      "name": "Read",
+      "nav": "Read",
+      "cat": "read",
+      "items": [
+        {
+          "kicker": "notes.example.com · 2h",
+          "title": "The three numbers that decide a small business's year",
+          "summary": "A sample thread about which figures deserve attention first — cash collected, repeat customers and the cost of a return — and why revenue alone rarely answers the question.",
+          "meta": "Sample · 6 min read",
+          "url": "https://example.com/read/three-numbers"
+        },
+        {
+          "kicker": "letters.example.com · yesterday",
+          "title": "A field guide to reading a quarterly letter",
+          "summary": "What changed, what management avoided, and what the outlook implies. A plain-text item with no media block.",
+          "meta": "Sample · 4 min read",
+          "url": "https://example.com/read/quarterly-letter"
+        }
+      ]
+    },
+    {
+      "name": "Watch",
+      "nav": "Watch",
+      "cat": "watch",
+      "items": [
+        {
+          "kind": "video",
+          "kicker": "Video · 12:04",
+          "title": "How to read a shipping report",
+          "summary": "A sample walkthrough: volume first, then mix, then the one number that changes the story.",
+          "meta": "Sample · 12:04",
+          "media": {"type": "video", "platform": "Example Video", "label": "EV", "duration": "12:04"},
+          "details": {
+            "summary": "Chapters",
+            "body": "00:00 Volume\n03:10 Mix\n08:45 The number that matters"
+          },
+          "url": "https://example.com/watch/shipping-report"
+        },
+        {
+          "kind": "image",
+          "kicker": "Images · carousel",
+          "title": "A notebook page on pricing",
+          "summary": "Five sample slides on price, margin and the difference between a discount and a decision.",
+          "meta": "Sample · 5 slides",
+          "media": {"type": "image", "platform": "Example Images", "label": "EI"},
+          "url": "https://example.com/watch/pricing"
+        }
+      ]
+    },
+    {
+      "name": "What ran today",
+      "nav": "Ran",
+      "cat": "ran",
+      "items": [
+        {
+          "kind": "task",
+          "kicker": "schedule · 08:00",
+          "title": "Morning digest",
+          "summary": "12 items collected, 4 kept, 8 skipped by the filter. No failed fetches.",
+          "meta": "1m 42s · sample",
+          "status": {"label": "done", "tone": "ok"},
+          "details": {
+            "summary": "Run stats",
+            "table": [
+              {"label": "Items seen", "value": "12"},
+              {"label": "Kept", "value": "4"},
+              {"label": "Skipped", "value": "8"},
+              {"label": "Failures", "value": "0"}
+            ]
+          }
+        },
+        {
+          "kind": "task",
+          "kicker": "schedule · 02:00",
+          "title": "Notes archive",
+          "summary": "248 files, 1.4 MB; archive written and verified.",
+          "meta": "9s · no agent",
+          "status": {"label": "done", "tone": "ok"},
+          "details": {
+            "summary": "Archive log",
+            "body": "files: 248\narchive: 1.4 MB\nintegrity: ok"
+          }
+        },
+        {
+          "kind": "alert",
+          "kicker": "alert · threshold",
+          "title": "EXAMPLE-01 crossed 42.00",
+          "summary": "The sample watch level was 42.00; the last close shown was 42.35.",
+          "meta": "Sample · price watch",
+          "status": {"label": "warn", "tone": "warn"},
+          "url": "https://example.com/markets/EXAMPLE-01"
+        }
+      ]
+    },
+    {
+      "name": "Code review",
+      "nav": "Code",
+      "cat": "code",
+      "items": [
+        {
+          "kind": "code",
+          "kicker": "example/briefing-editions · PR #12",
+          "title": "Fix: prevent duplicate renders",
+          "summary": "Adds a render lock and a slug check. Two review notes are open.",
+          "meta": "3 files · +64 −8",
+          "status": {"label": "changes requested", "tone": "warn"},
+          "details": {
+            "summary": "Review notes",
+            "body": "1. Release the lock on failure, not only on success.\n2. Check the slug before rendering.\n3. Add a test for an empty edition."
+          },
+          "url": "https://example.com/code/pr/12"
+        },
+        {
+          "kind": "code",
+          "kicker": "example/briefing-editions · PR #11",
+          "title": "Add the mobile section jump bar",
+          "summary": "Plain anchor links, sticky only on small screens, no JavaScript.",
+          "meta": "2 files · +31 −2",
+          "status": {"label": "merged", "tone": "ok"},
+          "url": "https://example.com/code/pr/11"
+        }
+      ]
+    }
+  ],
+  "sidebar": {
+    "note": {
+      "title": "About this sample",
+      "body": "Every item on this page is fictional. Links point to example.com. The page shows every supported block — text, video, image, task, alert and code review — with the All / Read / Watch / Ran / Code tabs."
+    },
+    "watch": {
+      "title": "Watch only",
+      "items": [
+        {"title": "A sample topic saved for later", "why": "Useful context, but not yet actionable."},
+        {"title": "Another sample watch item", "why": "Waiting for a second source before acting."}
+      ]
+    },
+    "scanned": "Sample edition · no live sources",
+    "creators": [
+      {
+        "name": "Example Research",
+        "meta": "sample publication",
+        "body": "A fictional creator entry showing the people-following block.",
+        "url": "https://example.com/people/example-research"
+      }
+    ]
+  },
+  "footer": "Sample edition for the briefing-editions skill. All content is fictional; links point to example.com."
+}
